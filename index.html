@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="BMD Updates Store - premium everyday clothing for modern wardrobes." />
+    <title>BMD Updates Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="announcement">
+      <p>Free delivery on orders over $100</p>
+      <button class="announcement-close" aria-label="Close announcement">&times;</button>
+    </div>
+
+    <header class="header">
+      <a class="brand" href="#" aria-label="BMD Updates Store home">
+        <span class="brand-mark">B</span>
+        <span>BMD UPDATES</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#new">New in</a>
+        <a href="#shop">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#about">About</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" aria-label="Search" data-action="search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 4 4"></path></svg>
+        </button>
+        <button class="icon-button bag-button" aria-label="Shopping bag" data-action="cart">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 7.5h15l-1 12h-13z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg>
+          <span class="cart-count">0</span>
+        </button>
+        <button class="menu-button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="new">
+        <div class="hero-copy">
+          <p class="eyebrow">The everyday edit / 2026</p>
+          <h1>Dress for<br />the life you live.</h1>
+          <p class="hero-text">Comfort-first essentials made for every plan, every pace, and every day.</p>
+          <a class="primary-button" href="#shop">Shop the collection <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-image" role="img" aria-label="Man in a neutral overshirt and trousers">
+          <img src="assets/hero-fashion.svg" alt="Man wearing a refined neutral outfit" />
+          <div class="hero-label">
+            <span>01</span>
+            <p>Modern<br />essentials</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-strip" id="collections" aria-label="Shop categories">
+        <a href="#shop" data-category="Trousers">
+          <img src="assets/trousers.svg" alt="Trousers" />
+          <span>Trousers</span>
+        </a>
+        <a href="#shop" data-category="Shorts">
+          <img src="assets/shorts.svg" alt="Shorts" />
+          <span>Shorts</span>
+        </a>
+        <a href="#shop" data-category="T-Shirts">
+          <img src="assets/tshirt.svg" alt="T-shirts" />
+          <span>T-Shirts</span>
+        </a>
+        <a href="#shop" data-category="Hoodies">
+          <img src="assets/hoodie.svg" alt="Hoodies" />
+          <span>Hoodies</span>
+        </a>
+      </section>
+
+      <section class="products" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Curated for you</p>
+            <h2>Best sellers</h2>
+          </div>
+          <div class="product-filter" aria-label="Product filters">
+            <button class="active" data-filter="All">All</button>
+            <button data-filter="Trousers">Trousers</button>
+            <button data-filter="Shorts">Shorts</button>
+            <button data-filter="Hoodies">Hoodies</button>
+          </div>
+        </div>
+        <div class="product-grid">
+          <article class="product-card" data-category="Trousers">
+            <div class="product-image">
+              <span class="tag">Bestseller</span>
+              <img src="assets/trousers.svg" alt="Relaxed cream trousers" />
+              <button class="quick-add" data-name="Relaxed Pleat Trouser" data-price="68">Quick add</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Relaxed Pleat Trouser</h3><p>Sand</p></div>
+              <strong>$68</strong>
+            </div>
+          </article>
+          <article class="product-card" data-category="T-Shirts">
+            <div class="product-image">
+              <img src="assets/tshirt.svg" alt="Black relaxed t-shirt" />
+              <button class="quick-add" data-name="Heavyweight Round Neck" data-price="32">Quick add</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Heavyweight Round Neck</h3><p>Black</p></div>
+              <strong>$32</strong>
+            </div>
+          </article>
+          <article class="product-card" data-category="Hoodies">
+            <div class="product-image">
+              <span class="tag">New</span>
+              <img src="assets/hoodie.svg" alt="Cream pullover hoodie" />
+              <button class="quick-add" data-name="Essential Pullover Hoodie" data-price="54">Quick add</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Essential Pullover Hoodie</h3><p>Oatmeal</p></div>
+              <strong>$54</strong>
+            </div>
+          </article>
+          <article class="product-card" data-category="Shorts">
+            <div class="product-image">
+              <img src="assets/shorts.svg" alt="Dark everyday shorts" />
+              <button class="quick-add" data-name="Everyday Cotton Short" data-price="38">Quick add</button>
+            </div>
+            <div class="product-info">
+              <div><h3>Everyday Cotton Short</h3><p>Charcoal</p></div>
+              <strong>$38</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="story" id="about">
+        <div class="story-image">
+          <img src="assets/story.svg" alt="Curated neutral clothing collection" />
+        </div>
+        <div class="story-copy">
+          <p class="eyebrow">Built for real life</p>
+          <h2>Good clothes.<br />No complications.</h2>
+          <p>Thoughtfully selected basics with reliable fabrics, considered fits, and versatile color. Everything in our collection is made to work harder in your wardrobe.</p>
+          <a href="#shop" class="text-link">Discover our story <span>→</span></a>
+        </div>
+      </section>
+
+      <section class="newsletter">
+        <p class="eyebrow">Join the list</p>
+        <h2>Fresh drops. Good news only.</h2>
+        <form class="newsletter-form">
+          <label class="sr-only" for="email">Email address</label>
+          <input id="email" type="email" placeholder="Email address" required />
+          <button type="submit" aria-label="Subscribe">→</button>
+        </form>
+        <p class="form-message" role="status"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark">B</span><span>BMD UPDATES</span></a>
+      <p>Premium essentials for every day.</p>
+      <div class="footer-links"><a href="#">Instagram</a><a href="#">Shipping</a><a href="#">Contact</a></div>
+      <p class="copyright">© 2026 BMD Updates Store</p>
+    </footer>
+
+    <aside class="cart-drawer" aria-hidden="true" aria-label="Shopping bag">
+      <div class="drawer-header"><h2>Your bag</h2><button class="drawer-close" aria-label="Close bag">×</button></div>
+      <div class="cart-items"><p class="empty-cart">Your bag is empty.</p></div>
+      <div class="drawer-footer">
+        <div><span>Subtotal</span><strong class="subtotal">$0</strong></div>
+        <button class="checkout-button">Checkout</button>
+      </div>
+    </aside>
+    <div class="overlay"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
